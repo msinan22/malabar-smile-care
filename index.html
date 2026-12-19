@@ -68,6 +68,15 @@
     gtag('config', 'G-XXXXXXXXXX');
   </script>
 
+  <script>
+  (function () {
+    var hash = window.location.hash || "";
+    if (hash.indexOf("invite_token=") !== -1 || hash.indexOf("recovery_token=") !== -1) {
+      window.location.replace("/admin/" + hash);
+    }
+  })();
+</script>
+
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
