@@ -10,52 +10,62 @@ collections:
   - name: "hero"
     label: "Hero Section"
     files:
-      - file: "data/hero.json"
+      - name: "hero"
+        file: "data/hero.json"
         label: "Hero Image"
         fields:
           - { label: "Hero Image", name: "image", widget: "image" }
 
   - name: "services"
     label: "Services"
-    file: "data/services/index.json"
-    fields:
-      - label: "Services List"
-        name: "services"
-        widget: "list"
-        allow_add: true
-        allow_delete: true
-        summary: "{{fields.title}}"
+    files:
+      - name: "services"
+        file: "data/services/index.json"
+        label: "Manage Services"
         fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Description", name: "description", widget: "text" }
-          - { label: "Image", name: "image", widget: "image" }
+          - label: "Services List"
+            name: "services"
+            widget: "list"
+            allow_add: true
+            allow_delete: true
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Image", name: "image", widget: "image" }
 
   - name: "doctors"
     label: "Doctors"
-    file: "data/doctors/index.json"
-    fields:
-      - label: "Doctors List"
-        name: "doctors"
-        widget: "list"
-        allow_add: true
-        allow_delete: true
-        summary: "{{fields.name}}"
+    files:
+      - name: "doctors"
+        file: "data/doctors/index.json"
+        label: "Manage Doctors"
         fields:
-          - { label: "Name", name: "name", widget: "string" }
-          - { label: "Role / Title", name: "role", widget: "string" }
-          - { label: "Experience", name: "experience", widget: "string" }
-          - { label: "Image", name: "image", widget: "image" }
+          - label: "Doctors List"
+            name: "doctors"
+            widget: "list"
+            allow_add: true
+            allow_delete: true
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Role / Title", name: "role", widget: "string" }
+              - { label: "Experience", name: "experience", widget: "string" }
+              - { label: "Image", name: "image", widget: "image" }
 
   - name: "gallery"
     label: "Gallery"
-    file: "data/gallery/index.json"
-    fields:
-      - label: "Gallery Items"
-        name: "gallery"
-        widget: "list"
-        allow_add: true
-        allow_delete: true
-        summary: "{{fields.title}}"
+    files:
+      - name: "gallery"
+        file: "data/gallery/index.json"
+        label: "Manage Gallery"
         fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Image", name: "image", widget: "image" }
+          - label: "Gallery Items"
+            name: "gallery"
+            widget: "list"
+            allow_add: true
+            allow_delete: true
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Image", name: "image", widget: "image" }
