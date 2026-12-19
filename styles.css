@@ -941,3 +941,24 @@ button {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* =========================================
+   CMS Dynamic Grids
+   ========================================= */
+.dynamic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .dynamic-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .dynamic-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+}

@@ -77,7 +77,7 @@
     <div class="container nav-container">
       <a href="#home" class="brand" aria-label="Malabar Smile Care Home">
         <!-- LOGO PLACEHOLDER -->
-        <div class="logo-placeholder" aria-hidden="true"><img src="images/logo.webp"></div>
+        <div class="logo-placeholder" aria-hidden="true"><img src="/uploads/logo.webp"></div>
         <div class="brand-text">
           <span class="brand-name">Malabar Smile Care</span>
           <span class="brand-tagline">Mavoor Road, Calicut</span>
@@ -128,12 +128,8 @@
           </div>
         </div>
 
-        <!-- Single Hero Image Slot -->
-        <div class="hero-media reveal">
-          <div class="img-placeholder hero-img-box">
-            <img src="images/msc-reception.webp"> <small>Replace with phone photo</small></span>
-          </div>
-        </div>
+        <!-- Single Hero Image Slot (CMS-driven) -->
+        <div id="hero-media-target" class="hero-media reveal"></div>
       </div>
     </section>
 
@@ -196,63 +192,7 @@
           </p>
         </div>
 
-        <div class="services-grid">
-          <article class="card service-card-row reveal">
-            <div class="img-placeholder service-thumb"><img src="images/cleaning.webp"></div>
-            <div class="service-copy">
-              <h3 data-en="General Checkups & Cleaning" data-ml="പരിശോധനയും ക്ലീനിംഗും">General Checkups & Cleaning</h3>
-              <p data-en="Exams, scaling & polishing." data-ml="പരിശോധനയും സ്കെയിലിംഗും.">Exams, scaling & polishing.</p>
-            </div>
-          </article>
-
-          <article class="card service-card-row reveal">
-            <div class="img-placeholder service-thumb"><img src="images/root.webp"></div>
-            <div class="service-copy">
-              <h3 data-en="Root Canal Treatment (RCT)" data-ml="റൂട്ട് കനാൽ (RCT)">Root Canal Treatment (RCT)</h3>
-              <p data-en="Tooth-saving endodontic care." data-ml="വേദനയില്ലാത്ത റൂട്ട് കനാൽ.">Tooth-saving endodontic care.</p>
-            </div>
-          </article>
-
-          <article class="card service-card-row reveal">
-            <div class="img-placeholder service-thumb"><img src="images/aligneres.webp"></div>
-            <div class="service-copy">
-              <h3 data-en="Braces & Aligners" data-ml="ബ്രേസുകളും അലൈനറുകളും">Braces & Aligners</h3>
-              <p data-en="Teeth alignment for all ages." data-ml="എല്ലാ പ്രായക്കാർക്കും ബ്രേസുകൾ.">Teeth alignment for all ages.</p>
-            </div>
-          </article>
-
-          <article class="card service-card-row reveal">
-            <div class="img-placeholder service-thumb"><img src="images/implants.webp"></div>
-            <div class="service-copy">
-              <h3 data-en="Dental Implants" data-ml="ഡെന്റൽ ഇംപ്ലാന്റുകൾ">Dental Implants</h3>
-              <p data-en="Natural tooth replacement." data-ml="ദീർഘകാല ഇംപ്ലാന്റ് ചികിത്സ.">Natural tooth replacement.</p>
-            </div>
-          </article>
-
-          <article class="card service-card-row reveal">
-            <div class="img-placeholder service-thumb"><img src="images/whitening.webp"></div>
-            <div class="service-copy">
-              <h3 data-en="Teeth Whitening" data-ml="പല്ല് വെളുപ്പിക്കൽ">Teeth Whitening</h3>
-              <p data-en="Safe in-clinic brightening." data-ml="സുരക്ഷിതമായ നിറം മാറ്റൽ.">Safe in-clinic brightening.</p>
-            </div>
-          </article>
-
-          <article class="card service-card-row reveal">
-            <div class="img-placeholder service-thumb"><img src="images/kids.webp"></div>
-            <div class="service-copy">
-              <h3 data-en="Kids' Dentistry" data-ml="കുട്ടികളുടെ ചികിത്സ">Kids' Dentistry</h3>
-              <p data-en="Stress-free visits for kids." data-ml="കുട്ടികൾക്ക് സൗഹൃദ ചികിത്സ.">Stress-free visits for kids.</p>
-            </div>
-          </article>
-
-          <article class="card service-card-row reveal">
-            <div class="img-placeholder service-thumb"><img src="images/bridges.webp"></div>
-            <div class="service-copy">
-              <h3 data-en="Crowns & Bridges" data-ml="ക്രൗണുകളും ബ്രിഡ്ജുകളും">Crowns & Bridges</h3>
-              <p data-en="Strong caps & restorations." data-ml="ബലമുള്ള ക്രൗണുകളും ബ്രിഡ്ജുകളും.">Strong caps & restorations.</p>
-            </div>
-          </article>
-        </div>
+        <div id="services-grid-target" class="dynamic-grid"></div>
       </div>
     </section>
 
@@ -266,37 +206,7 @@
           </p>
         </div>
 
-        <div class="team-grid">
-          <article class="card team-card reveal">
-            <div class="img-placeholder doctor-img-box">
-              <img src="images/mdoctor.webp">
-            </div>
-            <div class="team-info">
-              <h3 data-en="Dr. Harikrishnan M." data-ml="ഡോ. ഹരികൃഷ്ണൻ എം.">Dr. Harikrishnan M.</h3>
-              <p class="role" data-en="BDS, MDS (Endodontics) • Chief Dentist & Owner" data-ml="BDS, MDS (എൻഡോഡോണ്ടിക്സ്) • ചീഫ് ഡെന്റിസ്റ്റ്">
-                BDS, MDS (Endodontics) • Chief Dentist & Owner
-              </p>
-              <p class="exp" data-en="12 years experience in RCT & restorative care." data-ml="12 വർഷത്തെ പരിചയം.">
-                12 years experience in RCT & restorative care.
-              </p>
-            </div>
-          </article>
-
-          <article class="card team-card reveal">
-            <div class="img-placeholder doctor-img-box">
-              <img src="images/fdoctor.webp">
-            </div>
-            <div class="team-info">
-              <h3 data-en="Dr. Anjali Nair" data-ml="ഡോ. അഞ്ജലി നായർ">Dr. Anjali Nair</h3>
-              <p class="role" data-en="BDS • Associate Dentist" data-ml="BDS • അസോസിയേറ്റ് ഡെന്റിസ്റ്റ്">
-                BDS • Associate Dentist
-              </p>
-              <p class="exp" data-en="4 years experience in family & kids' dentistry." data-ml="4 വർഷത്തെ പരിചയം.">
-                4 years experience in family & kids' dentistry.
-              </p>
-            </div>
-          </article>
-        </div>
+        <div id="doctors-grid-target" class="dynamic-grid"></div>
       </div>
     </section>
 
@@ -307,11 +217,7 @@
           <h2 data-en="Inside Our Clinic" data-ml="ക്ലിനിക്ക് കാഴ്ചകൾ">Inside Our Clinic</h2>
         </div>
 
-        <div class="gallery-grid">
-          <div class="img-placeholder gallery-box reveal"><img src="images/gallery1.webp"></div>
-          <div class="img-placeholder gallery-box reveal"><img src="images/gallery2.webp"></div>
-          <div class="img-placeholder gallery-box reveal"><img src="images/gallery3.webp"></div>
-        </div>
+        <div id="gallery-grid-target" class="dynamic-grid"></div>
       </div>
     </section>
 
@@ -468,5 +374,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

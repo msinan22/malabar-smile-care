@@ -1,0 +1,16 @@
+{
+  "doctors": [
+    {
+      "name": "Dr. Harikrishnan M.",
+      "role": "BDS, MDS (Endodontics) • Chief Dentist & Owner",
+      "experience": "12 years experience in RCT & restorative care.",
+      "image": "/uploads/mdoctor.webp"
+    },
+    {
+      "name": "Dr. Anjali Nair",
+      "role": "BDS • Associate Dentist",
+      "experience": "4 years experience in family & kids' dentistry.",
+      "image": "/uploads/fdoctor.webp"
+    }
+  ]
+}

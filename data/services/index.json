@@ -1,0 +1,39 @@
+{
+  "services": [
+    {
+      "title": "General Checkups & Cleaning",
+      "description": "Exams, scaling & polishing.",
+      "image": "/uploads/cleaning.webp"
+    },
+    {
+      "title": "Root Canal Treatment (RCT)",
+      "description": "Tooth-saving endodontic care.",
+      "image": "/uploads/root.webp"
+    },
+    {
+      "title": "Braces & Aligners",
+      "description": "Teeth alignment for all ages.",
+      "image": "/uploads/aligneres.webp"
+    },
+    {
+      "title": "Dental Implants",
+      "description": "Natural tooth replacement.",
+      "image": "/uploads/implants.webp"
+    },
+    {
+      "title": "Teeth Whitening",
+      "description": "Safe in-clinic brightening.",
+      "image": "/uploads/whitening.webp"
+    },
+    {
+      "title": "Kids' Dentistry",
+      "description": "Stress-free visits for kids.",
+      "image": "/uploads/kids.webp"
+    },
+    {
+      "title": "Crowns & Bridges",
+      "description": "Strong caps & restorations.",
+      "image": "/uploads/bridges.webp"
+    }
+  ]
+}

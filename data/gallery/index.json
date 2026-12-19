@@ -1,0 +1,16 @@
+{
+  "gallery": [
+    {
+      "title": "Gallery Image 1",
+      "image": "/uploads/gallery1.webp"
+    },
+    {
+      "title": "Gallery Image 2",
+      "image": "/uploads/gallery2.webp"
+    },
+    {
+      "title": "Gallery Image 3",
+      "image": "/uploads/gallery3.webp"
+    }
+  ]
+}
