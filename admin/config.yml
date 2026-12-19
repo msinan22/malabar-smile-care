@@ -18,7 +18,6 @@ collections:
   - name: "services"
     label: "Services"
     file: "data/services/index.json"
-    label: "Manage Services"
     fields:
       - label: "Services List"
         name: "services"
@@ -34,7 +33,6 @@ collections:
   - name: "doctors"
     label: "Doctors"
     file: "data/doctors/index.json"
-    label: "Manage Doctors"
     fields:
       - label: "Doctors List"
         name: "doctors"
@@ -51,7 +49,6 @@ collections:
   - name: "gallery"
     label: "Gallery"
     file: "data/gallery/index.json"
-    label: "Manage Gallery"
     fields:
       - label: "Gallery Items"
         name: "gallery"
